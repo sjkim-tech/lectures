@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김서진 | ABC Lab 대표</title>
+<meta name="description" content="인공지능 시대에 역설적으로 더 중시되는 몸의 의미를 교육을 통해서 탐구합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sjkim-tech.github.io/lectures/">
+<meta property="og:title" content="김서진 | ABC Lab 대표">
+<meta property="og:description" content="인공지능 시대에 역설적으로 더 중시되는 몸의 의미를 교육을 통해서 탐구합니다.">
+<meta property="og:image" content="https://sjkim-tech.github.io/lectures/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'ABC lab Display';src:url('assets/ABC-LAB-Display.otf') format('opentype');font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#3865F7;--navy:#163070;--green:#2D5151;--grey:#A6B4BC;
+  --pink:#FFCFD6;--orange:#FFC7A1;--yellow:#FFFFAB;--lgreen:#D3FFC7;--mint:#C0FCD8;--lblue:#B0EAEE;
+  --ink:#10192E;--ink-2:#45506A;--line:#DDE3E8;--paper:#fff;
+  --font:'ABC lab Display','Noto Sans KR','Malgun Gothic',sans-serif}
+html{scroll-behavior:smooth}
+html,body{background:var(--paper);color:var(--ink);font-family:var(--font);font-feature-settings:'ss01';font-size:16px;line-height:1.65;word-break:keep-all}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav .name{font-weight:700;letter-spacing:.02em;text-decoration:none;color:var(--blue);font-size:17px}
+nav .menu{display:flex;gap:20px;font-size:14px;flex-wrap:wrap}
+nav .menu a{text-decoration:none;color:var(--ink-2)}
+nav .menu a:hover{color:var(--blue)}
+
+.hero{background:var(--navy) url('assets/hero-figure.png') no-repeat right -40px center/auto 108%;color:#fff}
+.hero .wrap{padding-top:92px;padding-bottom:88px}
+.hero .tag{font-feature-settings:normal;font-size:14px;color:var(--lblue);letter-spacing:.06em}
+.hero h1{font-size:clamp(44px,7vw,76px);font-weight:800;line-height:1.15;margin:12px 0 20px}
+.mail{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;border-bottom:1px dotted currentColor}
+.mail:hover{color:var(--lblue)}
+section .mail:hover{color:var(--blue)}
+.mail.done{border-bottom-style:solid}
+h1 .mail{font-size:17px;font-weight:400;margin-left:18px;vertical-align:baseline;letter-spacing:0;opacity:.92}
+.hero .roles{font-size:17px;color:#fff;opacity:.92}
+.hero .roles span{display:block;line-height:1.75}
+.hero p.intro{max-width:600px;margin-top:22px;font-size:18px;font-weight:700}
+.hero .links{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:1.5px solid #fff;background:transparent;color:#fff;border-radius:999px;padding:10px 20px;font-size:14px;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:#fff;border-color:#fff;color:var(--blue)}
+@media(max-width:860px){.hero{background-image:linear-gradient(rgba(22,48,112,.86),rgba(22,48,112,.86)),url('assets/hero-figure.png');background-position:center,right -120px center;background-size:auto,auto 100%}}
+
+section{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
+section h2{font-size:30px;font-weight:800;color:var(--blue);margin-bottom:8px}
+section .sub{color:var(--ink-2);font-size:15px;margin-bottom:26px}
+section .sub:empty{margin-bottom:20px}
+
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;counter-reset:app}
+.app{counter-increment:app;display:flex;flex-direction:column;background:#fff;border:1.5px solid var(--blue);border-radius:14px;padding:20px 22px 18px;text-decoration:none;color:var(--blue);transition:background .18s,color .18s;min-height:220px}
+.app::before{content:"0" counter(app);font-size:13px;letter-spacing:.06em;margin-bottom:14px}
+.app b{font-size:24px;font-weight:800;line-height:1.3}
+.app p{font-size:14px;color:var(--ink-2);margin-top:8px;flex:1;transition:color .18s}
+.app .t{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-2);transition:color .18s,border-color .18s}
+.app .go{float:right;font-weight:700;color:var(--blue);transition:color .18s}
+.app:hover{background:var(--blue);color:#fff}
+.app:hover p,.app:hover .t,.app:hover .go{color:#fff}
+.app:hover .t{border-color:rgba(255,255,255,.4)}
+
+.cv{display:grid;grid-template-columns:170px 1fr;gap:6px 24px}
+.cv dt{font-size:14px;color:var(--blue);padding-top:2px}
+.cv dd{margin-bottom:14px}
+.cv dd b{font-weight:700}
+.cv dd span{display:block;color:var(--ink-2);font-size:14.5px}
+@media(max-width:640px){.cv{grid-template-columns:1fr}.cv dd{margin-bottom:16px}}
+h3.h{font-size:18px;font-weight:800;color:var(--navy);margin:42px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--blue)}
+section h3.h:first-of-type{margin-top:0}
+#writing h3.h:first-of-type{margin-top:42px}
+h3.h small{font-weight:400;font-size:13px;color:var(--ink-2);margin-left:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+details[open]{border-color:var(--blue)}
+details summary{padding:12px 18px;cursor:pointer;font-weight:700;color:var(--navy)}
+details summary small{color:var(--blue);font-weight:400;margin-left:8px}
+details ul{list-style:none;padding:0 18px 14px}
+details li{padding:7px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
+details li b{color:var(--ink);font-weight:700}
+details.hist>div{padding:0 18px 14px}
+details.hist h4{font-size:16px;margin:18px 0 8px;color:var(--blue);font-weight:700}
+details.hist .cv{grid-template-columns:90px 1fr}
+details.hist .cv dd{margin-bottom:6px;font-size:14.5px;color:var(--ink-2)}
+ul.plain{list-style:none}
+ul.plain li{padding:7px 0;border-bottom:1px solid var(--line)}
+
+footer{background:var(--navy);color:#fff;padding:36px 0 44px;font-size:13px;line-height:1.8}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:34px;display:block}
+footer p{opacity:.85;text-align:right}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="name" href="#top">김서진</a>
+  <div class="menu"><a href="#apps">Body&amp;AI 체험하기</a><a href="#cv">이력</a><a href="#projects-sec">프로젝트</a><a href="#writing">집필·연구</a><a href="#talks-sec">강의·자문</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+    <div class="tag">LECTURES · RESEARCH · PROJECTS</div>
+    <h1>김서진<button type="button" class="mail" data-copy="sjkim@abclab.kr" title="누르면 메일 주소가 복사됩니다">sjkim@abclab.kr</button></h1>
+    <div class="roles"><span>주식회사 애이비씨랩(ABC Lab) 대표이사</span><span>국민대학교 일반대학원 공연영상학과 겸임교수</span><span>대한무용학회 이사</span></div>
+    <p class="intro">인공지능 시대에 역설적으로 더 중시되는 몸의 의미를 교육을 통해서 탐구합니다.</p>
+    <div class="links"><a class="btn primary" href="#apps">Body&amp;AI 체험하기</a><a class="btn" href="#cv">이력 보기</a><a class="btn" href="https://www.abclab.kr" target="_blank" rel="noopener">ABC Lab ↗</a></div>
+</div></header>
+
+<div class="wrap">
+  <section id="apps">
+    <h2>Body&amp;AI 체험하기</h2>
+    <p class="sub">웹캠이 얼굴, 몸, 손을 읽고 반응합니다. Chrome에서 열고 카메라를 허용하면 실행됩니다.<br>비밀번호가 필요합니다. 문의: <button type="button" class="mail" data-copy="sjkim@abclab.kr" title="누르면 메일 주소가 복사됩니다">sjkim@abclab.kr</button></p>
+    <div class="apps">
+      <a class="app" href="apps/face-afterimage.html" target="_blank"><b>얼굴로 춤추기</b><p>눈을 깜빡이면 섬광이 터지고 얼굴의 잔상이 남습니다. 웃을수록 화면이 따뜻하게 물들고, 눈썹을 올리면 빛 입자가 떠오릅니다.</p><div class="t">얼굴 · 점 478개<span class="go">열기 ↗</span></div></a>
+      <a class="app" href="apps/duet-follow.html" target="_blank"><b>몸으로 춤추기</b><p>무용수가 움직이면 아바타가 그 몸을 읽고 따라옵니다. 따라오기, 골라 섞기, 듀엣 세 가지 방식이 있습니다.</p><div class="t">몸 · 관절 33개<span class="go">열기 ↗</span></div></a>
+      <a class="app" href="apps/perform.html" target="_blank"><b>손으로 춤추기</b><p>엄지와 검지를 붙인 채 허공에 선을 그리면, 금빛 선이 지나가며 그 선을 종소리로 읽습니다. 소리가 납니다.</p><div class="t">손 · 소리<span class="go">열기 ↗</span></div></a>
+    </div>
+  </section>
+
+  <section id="cv">
+    <h2>이력</h2><p class="sub"></p>
+    <h3 class="h">경력</h3><dl class="cv" id="t-career"></dl>
+    <h3 class="h">학력</h3><dl class="cv" id="t-edu"></dl>
+    <h3 class="h">수상</h3>
+    <ul class="plain"><li>문화체육관광부 장관상 (2023)</li><li>한국문화예술교육진흥원 원장상 (2023)</li><li>국민대학교 산학협력 우수기관상 (2020)</li></ul>
+    <h3 class="h">자격</h3>
+    <ul class="plain"><li>문화예술교육사 2급 (문화체육관광부)</li><li>People Dancing(영국) Level 4 Certificate 「Approaches to Dance for People with Parkinson's」 (Merit, 2026.7)</li></ul>
+    <h3 class="h">지식재산권 <small>출원인·권리자: 주식회사 애이비씨랩</small></h3><dl class="cv" id="t-ip"></dl>
+  </section>
+
+  <section id="projects-sec">
+    <h2>주요 프로젝트</h2><p class="sub"></p>
+    <h3 class="h">교육 콘텐츠 개발·운영</h3><dl class="cv" id="t-proj"></dl>
+    <h3 class="h">연구·컨설팅 사업</h3><dl class="cv" id="t-cons"></dl>
+    <h3 class="h">공연 제작·전시</h3><dl class="cv" id="t-show"></dl>
+  </section>
+
+  <section id="writing">
+    <h2>집필 · 연구</h2><p class="sub"></p>
+    <dl class="cv" id="t-pubs"></dl>
+    <h3 class="h">발제·학술활동</h3><dl class="cv" id="t-acad"></dl>
+  </section>
+
+  <section id="talks-sec">
+    <h2>강의 · 자문 · 심사</h2><p class="sub"></p>
+    <h3 class="h">강의·연수</h3><div id="t-talks"></div>
+    <h3 class="h">자문·컨설팅</h3><dl class="cv" id="t-adv"></dl>
+    <h3 class="h">심사·심의</h3><dl class="cv" id="t-jury"></dl>
+  </section>
+
+  <section id="history">
+    <details class="hist"><summary>ABC LAB 주요연혁<small>2020 – 2026</small></summary><div id="t-hist"></div></details>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  <a href="https://www.abclab.kr" target="_blank" rel="noopener"><img src="assets/logo-white.png" alt="ABC lab"></a>
+  <p><b>© 2026 김서진</b> · 이 페이지와 체험 콘텐츠의 무단 복제 및 배포를 금합니다.<br>문의 <button type="button" class="mail" data-copy="sjkim@abclab.kr" title="누르면 메일 주소가 복사됩니다">sjkim@abclab.kr</button> · <a href="https://www.abclab.kr" target="_blank" rel="noopener">www.abclab.kr</a></p>
+</div></footer>
+
+<script>
+const CV={"경력": [["2020.2 – 현재", "주식회사 애이비씨랩 / 대표이사", "소셜벤처 ABC LAB 대표로 몸기반 예술융합교육 콘텐츠 개발·운영 총괄"], ["2026.3 – 현재", "국민대학교 일반대학원 공연영상학과 / 겸임교수", "Dance&AI 강의(전공/교양)"], ["2021.3 – 현재", "대한무용학회 / 이사", ""], ["2019.3 – 2024.2", "국민대학교 공연예술학부·소프트웨어융합대학원 / 겸임교수", "융합교육론, 문화예술교육의 이해 등 강의"], ["2016.9 – 2019.2", "국민대학교 공연예술학부 / 강사", "교수매체활용연구, 교육콘텐츠개발 등 강의"], ["2015.1 – 2020.2", "조우(현 주식회사 애이비씨랩) / 대표", "문화예술교육기획사 대표로 교육 기획·운영 및 강사 교육"], ["2014.2 – 2015.2", "문화예술놀다 / 기획팀 사원", "문화콘텐츠 및 교육콘텐츠 기획·운영"], ["2010.3 – 2013.7", "한국문화예술교육진흥원 / 예술강사", "문화예술교육 강사"]], "학력": [["2018.3 – 2024.8", "국민대학교 / 공연영상학 박사", "학위논문 「몸기반 예술융합교육은 어떻게 만들어지는가?」"], ["2009.3 – 2011.2", "국민대학교 / 공연영상학과 무용학 석사", "학위논문 「무용기질의 구인 탐색」"], ["2005.3 – 2009.2", "국민대학교 / 공연예술학부 무용전공 학사", ""]], "교육 콘텐츠 개발·운영": [["2026", "AI디지털배움터 사업 운영 총괄대표", "경기도, 과학기술정보통신부, (재)경기도경제과학진흥원"], ["2025", "신체추정 머신러닝 모델을 활용한 창의교육 시스템 〈댄싱봇〉 개발", "스마일게이트"], ["2024", "주제중심 학교문화예술교육 〈예술로 탐구생활〉 1권역 총괄대표", "한국문화예술교육진흥원, 문화체육관광부"], ["2023", "가상환경에서의 몸기반 융합교육을 위한 메타버스 시스템 개발", "예술경영지원센터, 문화체육관광부"], ["2023", "〈성동, 빛으로 생동하는 예술〉 총괄디렉터 (기술입은 문화예술교육 2023 우수사례 선정)", "성동 권역"], ["2023", "증강현실 기반 융복합 교육 프로그램 개발·운영", "(주)LG, LG연암문화재단, 국립아시아문화전당, 광주아시아문화전당재단"], ["2022–2023", "가상현실 기반 융복합 교육 프로그램 제공·운영", "스마일게이트, 희망스튜디오"], ["2022", "증강현실을 활용한 무용교육 프로그램 개발·운영", "한국문화예술교육진흥원, 문화체육관광부"], ["2021", "가상현실 기반 융복합 교육 프로그램 개발·운영", "(주)LG, LG연암문화재단, 한국메세나협회"], ["2020–2022", "인터랙티브 AI 퍼포먼스 융복합 교육 프로그램 개발·운영", "양재AI허브, 서울시"], ["2020–2021", "어린이를 위한 인공지능 예술 융합교육 프로그램 개발·운영", "이석영뉴미디어도서관"], ["2020–2021", "인터랙티브 미디어 퍼포먼스를 활용한 융복합 교육 프로그램 개발·운영", "한국문화예술교육진흥원, 문화체육관광부"], ["2020", "온라인 기반 융복합 교육 프로그램 개발·운영", "한국문화예술회관연합회, 문화체육관광부"], ["2019–2021", "가족대상 융합예술교육 프로그램 운영", "서울문화재단, 서울시, 도봉문화재단"], ["2016–2021", "시각예술과 움직임 창의융합교육 콘텐츠 〈뜻밖의 예술®〉 개발·운영", "서울문화재단, 국민대학교, 마포문화재단, 서부교육지원청"], ["2016–2021", "군장병 대상 예술교육 프로그램 운영", "한국문화예술교육진흥원, 국방부"], ["2015–2019", "청소년대상 예술과 기술 융합교육 프로그램 운영", "한국콘텐츠진흥원, 국민대학교, 사회복지법인 사랑의힘, 꿈이룸학교, 넥슨컴퓨터박물관"]], "연구·컨설팅 사업": [["2017", "뉴미디어-예술 대안학교 교과 컨설팅 연구 사업", "사회복지법인 사랑의힘, 꿈이룸학교"], ["2017", "청소년 교육 콘텐츠 〈예술코딩〉 연구 개발 사업", "서울문화재단, 서울시"], ["2016", "뉴미디어-예술 대안학교 정규교과 개발 연구 사업", "사회복지법인 사랑의힘, 꿈이룸학교"]], "공연 제작·전시": [["2023", "《PROMPT DANCE; 명령하는 기계, 상상하는 인간》 (성동문화재단 소월아트홀)", "총괄디렉터(제작)"], ["2021", "관객참여형 온라인 인터랙티브 퍼포먼스 〈Z플래닛 에피소드2: 프리퀄〉", "총괄디렉터(제작)"], ["2021", "경기도어린이박물관 오픈랩 전시 「어린이라는 세계」 (2021.10–12)", "참여작가"], ["2020", "인터랙티브 퍼포먼스 필름 〈Z플래닛 에피소드1: 프리퀄〉", "총괄디렉터(제작)"]], "집필·연구": [["2026", "\"Playfulness and Social–Emotional Support as Predictors of Elementary Students' AI Self-Efficacy\" (공저, 제3저자)", "Interactive Learning Environments (SSCI, Q1)"], ["2026", "「초등학생의 디지털 시민성 함양을 위한 예술 융합 AI 윤리 교육 프로그램 설계」 (공저)", "한국컴퓨터교육학회·한국정보교육학회 2026 동계연합학술대회"], ["2023", "「몸기반 예술융합교육은 어떻게 만들어지는가?」", "국민대학교 일반대학원 박사학위논문"], ["2023", "「초등학교 AI융합교육의 놀이학습 적용방안 탐색: 몸 놀이와 가족의 창의적 학습을 중심으로」 (공저)", "한국컴퓨터교육학회 학술발표대회논문집"], ["2022", "『놀이로 배우는 인공지능』 공동집필 — 몸놀이로 코딩과 인공지능을 배우는 예술융합창작 프로젝트 학습서", "제이펍"], ["2021", "「인공지능 기술을 활용한 융합교육 사례 연구」 (A Case Study for Arts Based Convergence Education Using Artificial Intelligence Technology)", ""], ["2020", "「포스트 코로나를 대비하는 예술교육: 언택트 시대의 몸교육에 관한 소고」", ""]], "강의·연수": [["2026", "국민대학교", "일반대학원 무용학전공 'Dance & AI'(1·2학기), 교양 강의(2학기)"], ["2026", "서초구 사회적경제통합지원센터", "문화예술청년 창업지원 프로젝트 워크숍 특강 (2026.11.16)"], ["2026", "전북특별자치도교육청 학부모지원센터", "월간 학부모 아카데미 AX 심화과정 특강 'AI로 문화감수성 열기' (2026.7.22)"], ["2026", "제물포 AI융합교육센터", "AI 디지털 기반 교육혁신 역량강화 연수 '둠칫둠칫 AI아뜰리에', '인공지능으로 춤추는 히치하이커' (2026.6.13)"], ["2026", "인천아트플랫폼", "예술교육가 양성과정 강의"], ["2026", "한국문화예술교육진흥원", "2026 문화예술교육사 현장역량 강화사업 연수 '매력적인 문화예술교육은 어떻게 만들어지는가? – ABC Lab의 개발 사례 및 기획 실습'"], ["2026", "(사)서울시자치구문화재단연합회", "매력일자리 인턴 대상 사전직무교육"], ["2026", "강원문화재단", "디딤돌 문화예술교육 강의"], ["2025", "한국문화예술교육진흥원", "문화예술교육사 사례 발제"], ["2025", "구로문화재단", "문화예술교육 사례 발제"], ["2025", "이화여자대학교 무용과", "무용리더십 특강, 취·창업 멘토링 특강"], ["2025", "전북특별자치도 문화관광재단", "청년문화예술프로젝트 '창년싸롱' 특강"], ["2024", "충북문화재단", "경력 예술단체 대상 강의"], ["2024", "서울창의예술교육센터(성동)", "예술강사 대상 강의"], ["2024", "이화여자대학교 융합콘텐츠학과", "'융코니의 밤' 특강"], ["2024", "파라다이스문화재단", "좌담 '예술×기술 감상자 교육의 출발점'"], ["2024", "체인지메이커 컨퍼런스", "'인공지능시대 몸 둘 바 알고 싶은 사람들'"], ["2023", "기술입은 문화예술교육", "2023 우수문화예술교육 사례 발표 '성동, 빛으로 생동하는 예술'"], ["2023", "문화취약지역 온라인 문화예술교육 지원사업", "〈랜선예술친구〉 사례공유회"], ["2023", "홍익대학교 시각디자인과", "'Body-based Learning, Using AI' 강의"], ["2023", "조선대학교·조선대학교 교육대학원", "'무용을 기반으로 한 변화와 혁신', '미래 무용교육이 나아가야 할 방향' 강의"], ["2023", "성동구사회적경제지원센터", "'현장사례 아카데미' 강의"], ["2023", "서강대학교", "'아트코리아랩: 예술과 기술의 융합교육 가능성과 전략' 강의"], ["2023", "교육부·현대경제연구원", "2023학년도 상반기 학교예술교육 교원역량강화 과정 강의"], ["2023", "광주무용협회", "'무용을 기반으로 한 변화와 혁신' 강의"], ["2023", "국민대학교", "문화예술교육의 이해(교양 1·2학기), 축제문화예술콘텐츠, 융합문화예술콘텐츠, 소프트웨어융합대학원 소프트웨어융합교육론"], ["2022", "청주교육대학교", "'혁신 미래사회 대비 교양 특강'"], ["2022", "한국문화예술교육진흥원", "'미래 디지털 교육 동향 세미나' 강의, '꿈의 댄스팀 결과공유회' 사례발표, '2022 창의예술교육 랩' 특강, 기획자 대상 '기획을 기획하는 기획자—예술과 기술 융합교육' 강의"], ["2022", "서강대학교", "아트앤테크놀로지학과 ATC 멘토링 체험형 워크숍"], ["2022", "대전문화재단", "문화예술교육사 매개자 양성교육 역량강화 워크숍"], ["2022", "충남대학교(국립대학육성사업)", "지역사회 맞춤형 예술강사 역량강화 프로그램 '언택트시대에도 통하는 몸기반 융합교육' 강의"], ["2022", "국민대학교", "문화예술교육의 이해(교양 1·2학기), 축제문화예술콘텐츠, 융합문화예술콘텐츠, 소프트웨어융합교육론"], ["2021", "국민대학교 소프트웨어융합대학원", "강연 '소프트웨어 교육에 대한 이야기를 듣다—인공지능을 활용한 예술중심 융합교육 운영 사례'"], ["2021", "한국문화예술교육진흥원", "기획자 대상 '4차산업혁명시대 문화예술교육 바라보기' 강의, 학교예술강사 연구 코스워크 '예술강사의 자화상' 강연"], ["2021", "전주문화재단", "창작예술학교 '문화예술교육 기획연구실습과정 개발·운영—도구와 재료 탐색' 강의"], ["2021", "인천문화재단", "온라인 문화예술교육 설계를 위한 역량강화 세미나 강연"], ["2021", "서울문화재단", "2021 서울예술교육 TA월간웨비나 '어디서부터 예술교육의 Research는 시작되는가?' 강연"], ["2021", "국민대학교", "문화예술교육의 이해(교양 1·2학기), 지역·시민문화예술콘텐츠, 무용교육교재 교구개발 및 활용"], ["2020", "국립아시아문화전당", "어린이 문화예술교육포럼 강연"], ["2020", "한국교육학술정보원", "'AI기술을 활용한 융합교육' 강연"], ["2020", "양재AI허브", "'예술과 AI융합교육' 강연"], ["2020", "국민대학교", "문화예술교육의 이해(교양 2학기), 지역·시민문화예술콘텐츠, 무용교육교재 교구개발 및 활용"], ["2019", "국민대학교 소프트웨어융합대학원", "강연"], ["2019", "국민대학교", "지역문화예술콘텐츠, 예술과 문화다양성, 시민문화예술콘텐츠, 무용교육교재 교구개발 및 활용"], ["2018", "국민대학교", "지역문화예술콘텐츠, 예술과 문화다양성"], ["2017", "국민대학교", "지역문화예술콘텐츠, 시민문화예술콘텐츠"], ["2016", "국민대학교", "지역문화예술콘텐츠, 무용교육교재 교구개발 및 활용"]], "발제·학술활동": [["2026", "(사)대한무용학회 2026 국내학술대회 발제 '블랙박스를 가르칠 수 있을까: AI무용교육의 문턱에서 묻다' (2026.6.12)"], ["2026", "(사)대한무용학회×한국무용예술학회 국제학술심포지엄 질의자 참여 (2026.11.14)"], ["2025", "대한무용학회 KSD콜로키움 발제"], ["2024", "Scratch Conference 2024 Hands-on Workshop 'Doomchit Doomchit AI Ateliers'"], ["2024", "한국문화예술교육진흥원 제5회 미래 문화예술교육 포럼 발제"], ["2021", "WDAAP-KSD International Dance Conference 발제 'A Case Study for Arts Based Convergence Education Using Artificial Intelligence Technology'"], ["2021", "대한무용학회 국내학술대회 학술워크숍 'AI와 함께 하는 예술중심 융합교육 콘텐츠 사례' 강연"]], "자문·컨설팅": [["2026", "한국문화예술회관연합회", "2026 문예회관 종합컨설팅 지원 사업 컨설턴트 (여주세종국악당·인천중구문화회관)"], ["2026", "강원문화재단", "디딤돌 문화예술교육 선정단체 컨설팅"], ["2026", "한국문화예술교육진흥원", "문화예술교육사 교육과정 '문화예술교육 관리 실무' 교안 검토 및 자문"], ["2025", "한국문화관광연구원", "한국문화예술교육진흥원 '문화예술교육 공급자 분류체계 연구' 자문"], ["2024–2025", "한국문화예술교육진흥원", "인재개발연수센터 경력개발 컨설턴트"], ["2022", "도봉문화재단", "구민주도형 창의예술교육 컨설팅"], ["2022", "양천문화재단", "2022 문화예술교육사 현장역량강화 사업 자문"], ["2021", "경인교육대학교", "'디지털 시대 문화예술교육에서 블렌디드 러닝 실천 가이드' 자문"], ["2021", "한국문화예술교육진흥원", "〈예술로 탐구생활〉 예술강사 프로젝트 자문"], ["2021", "도봉문화재단", "구민주도형 창의예술교육 프로그램 자문"], ["2021", "서울문화재단", "문화예술교육 지역 확장을 위한 온라인 자문"], ["2017", "경기대학교 산학협력단", "꿈다락토요문화학교 주말예술캠퍼스 자문"]], "심사·심의": [["2026", "한국문화예술교육진흥원", "문화예술교육사 교육과정 검토위원"], ["2026", "강원문화재단", "디딤돌 문화예술교육 심의위원"], ["2025", "한국문화예술교육진흥원", "문화예술교육 AI해커톤 심사위원"], ["2025", "서울문화재단", "AI웹앱 개발 문화예술교육 심의위원"], ["2022", "성동구 서울청년센터 성동오랑", "심사위원"], ["2021", "고양어린이박물관", "메이커 스페이스 위탁 업체 선정 심사위원"]], "ip": [["특허 등록", "예술과 기술의 융합 교육을 위한 가상 스테이지에서의 아바타 제공 장치 및 방법 (발명자: 김서진)", "제10-2584076호", "출원 2021.9.8 · 등록 2023.9.25"], ["특허 등록", "무용 동작에 대한 모션 데이터의 아카이빙을 위한 장치 및 방법 (발명자: 김서진)", "제10-3022703호", "출원 2024.12.13 · 등록 2026.9.16"], ["특허 출원", "블록 코딩을 이용한 예술 창작 융합 교육 프로그램 제공 장치 및 방법 (발명자: 김서진)", "출원 제10-2024-0185394호", "출원 2024.12.13"], ["상표 등록", "뜻밖의예술 (제41류)", "제40-2255692호", "출원 2023.4.12 · 등록 2024.10.2"], ["상표 등록", "ABClab (제41류)", "제40-2611147호", "출원 2025.5.20 · 등록 2026.10.22"]]};
+const esc=x=>String(x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const row=(y,t,s)=>`<dt>${esc(y)}</dt><dd><b>${esc(t)}</b>${s?`<span>${esc(s)}</span>`:''}</dd>`;
+const fill=(id,rows,f)=>document.getElementById(id).innerHTML=rows.map(f).join('');
+fill('t-career',CV['경력'],r=>row(r[0],r[1].replace(' / ',' · '),r[2]));
+fill('t-edu',CV['학력'],r=>row(r[0],r[1].replace(' / ',' · '),r[2]));
+fill('t-ip',CV.ip,r=>row(r[0],r[1],r[2]+' · '+r[3]));
+fill('t-proj',CV['교육 콘텐츠 개발·운영'],r=>row(r[0],r[1],'파트너: '+r[2]));
+fill('t-cons',CV['연구·컨설팅 사업'],r=>row(r[0],r[1],'파트너: '+r[2]));
+fill('t-show',CV['공연 제작·전시'],r=>row(r[0],r[1],r[2]));
+fill('t-pubs',CV['집필·연구'],r=>row(r[0],r[1],r[2]));
+fill('t-acad',CV['발제·학술활동'],r=>row(r[0],r[1],''));
+fill('t-adv',CV['자문·컨설팅'],r=>row(r[0],r[1],r[2]));
+fill('t-jury',CV['심사·심의'],r=>row(r[0],r[1],r[2]));
+// 강의·연수: 연도별로 묶어 접었다 펴기
+const byYear={};CV['강의·연수'].forEach(r=>(byYear[r[0]]=byYear[r[0]]||[]).push(r));
+document.getElementById('t-talks').innerHTML=Object.keys(byYear).sort().reverse().map((y,i)=>`<details${i===0?' open':''}><summary>${y}<small>${byYear[y].length}건</small></summary><ul>${byYear[y].map(r=>`<li><b>${esc(r[1])}</b> · ${esc(r[2])}</li>`).join('')}</ul></details>`).join('');
+const HIST=[["2020", [["2월 5일", "주식회사 애이비씨랩 법인 설립"], ["3월", "서울지방중소벤처기업청 여성기업 지정"], ["3월", "한국문화예술교육진흥원 융복합 교육운영기관 선정"], ["4월", "서울문화재단 교육운영 협약"], ["8월", "순천문화재단 융합교육 운영 협약"], ["10월", "AI양재허브 융복합 프로그램 운영 협약"], ["10월", "한국문화예술회관연합회 온라인 융복합 교육운영기관 선정"], ["11월", "한국교육학술정보원 융합교육 운영 협약"], ["12월", "국민대학교 우수가족회사 공로상 수상"], ["12월", "문화체육관광부 창의혁신형 예비사회적기업 지정"]]], ["2021", [["1월", "네이버 해피빈 업무제휴 협약"], ["1월", "째깍악어 주식회사 업무 협약"], ["3월", "한국문화예술교육진흥원 융복합 교육운영기관 선정"], ["4월", "서울문화재단 교육운영 협약"], ["4월", "AI양재허브 융복합 프로그램 운영 협약"], ["4월", "이석영뉴미디어도서관 업무협약"], ["4월", "ABC LAB TA트레이닝 런칭 및 TA양성"], ["5월", "한국문화예술교육진흥원 국방부 협력 교육운영기관 선정"], ["5월", "LG아트스쿨 운영 (사)한국메세나협회 업무 협약"], ["7월", "도봉문화재단 문화예술교육 프로그램 운영 협약"], ["9월", "경기도어린이박물관 전시 운영 협약"], ["11월", "중구교육지원센터 교육 운영 협약"]]], ["2022", [["5월", "한국문화예술교육진흥원 교육운영기관 선정"], ["5월", "성동문화재단 교육운영 협력기관 협약"], ["6월", "AI양재허브 융복합 프로그램 운영 협약"], ["6월", "예술경영지원센터 교육운영기관 선정"], ["7월", "성동구청 교육사업 운영 업무 협약"], ["8월", "글로벌 게임회사 스마일게이트 업무 협약"], ["9월", "LG아트스쿨 운영 (사)한국메세나협회 업무 협약"], ["11월", "교육부 진로체험 인증기관 지정"], ["12월", "관악문화재단 문화예술교육 프로그램 운영 협약"]]], ["2023", [["1월", "교육부 한국과학창의재단 디지털새싹 국민대학교 교육운영기관 협약"], ["3월", "국립아시아문화전당재단 융합교육 운영 협약"], ["5월", "교육부 한국과학창의재단 디지털새싹 한성대학교 교육운영기관 협약"], ["5월", "서울문화재단 교육운영기관 선정"], ["6월", "한국문화예술교육진흥원 교육운영기관 선정"], ["6월", "성동문화재단 교육운영 협력기관 협약"], ["6월", "예술경영지원센터 교육운영기관 선정"], ["6월", "예술경영지원센터 예술IP디지털 부가사업 선정"], ["7월", "LG아트스쿨 운영 (사)한국메세나협회 업무 협약"], ["9월", "예술·기술 융합교육을 위한 가상스테이지에서의 아바타 제공 장치 및 방법 특허 등록(제10-2584076호)"], ["9월", "글로벌 게임회사 스마일게이트 업무 협약"], ["10월", "세종특별자치교육청 창의융합교육축제 교육운영 협약"], ["10월", "강릉문화재단 전문인력양성 교육운영 협약"], ["11월", "한국문화예술교육진흥원 원장 감사장 수상"], ["11월", "문화체육관광부 표창 수상"], ["12월", "광주미디어아트플랫폼 융합교육 운영 협약"], ["12월", "국립아시아문화전당재단 융합교육 운영 협약"]]], ["2024", [["1월", "한국문화예술교육진흥원 학교문화예술교육 운영사업 1권역(서울·경기·인천) 운영사 선정"], ["3월", "한국문화예술위원회 업무 협약"], ["5월", "청와대 어린이날 문화예술교육 ‘놀라운 청와대, 놀놀!’ 프로그램 운영 청와대재단 업무 협약"], ["5월", "서울시민대학 동남권캠퍼스 AI예술교육 프로그램 운영 서울특별시 평생교육진흥원 업무 협약"], ["6월", "LG아트클래스 운영 (사)한국메세나협회 업무 협약"], ["6월", "글로벌 게임회사 스마일게이트 업무 협약"], ["6월", "예술경영지원센터 업무 협약"], ["9월", "웁서울 비주얼아트 페스티벌 전시, 퍼포먼스, 워크숍 운영"], ["10월", "크리에이티브 성수 체인지메이커 컨퍼런스, 전시 운영 루트임팩트, 성동문화재단, 성동구 업무 협약"], ["10월", "뜻밖의예술 상표 등록(제40-2255692호)"], ["11월", "청와대 교육페스타 프로그램 운영 청와대재단 업무 협약"], ["12월", "블록 코딩을 이용한 예술 창작 융합 교육 프로그램 제공 장치 및 방법 특허 출원(출원 제10-2024-0185394호)"], ["12월", "무용 동작에 대한 모션 데이터의 아카이빙을 위한 장치 및 방법 특허 출원"]]], ["2025", [["1월", "경상북도교육청 교원 대상 AI·예술 융합교육 프로그램 운영 및 업무 협약"], ["2월", "미국 비영리단체 KKOM 프로그램 운영 및 업무 협약"], ["3월", "한국문화예술위원회 업무 협약"], ["3월", "거점사업(정규 프로그램 및 방학 중 워크숍) 운영"], ["5월", "한국공예디자인문화진흥원 문화역서울284 RTO365 프로그램 운영 및 업무 협약"], ["7월", "서울상상나라 프로그램 운영 및 업무 협약"], ["8월", "글로벌 게임회사 스마일게이트 업무 협약"], ["9월", "한국문화예술교육진흥원 예비 문화예술교육사 실습처 운영사업 운영사 선정 및 업무 협약"], ["9월", "서울문화재단 서울 문화예술교육 지원사업(유아) 선정 및 업무 협약"]]], ["2026", [["1월", "거점사업(정규 프로그램 및 방학 중 워크숍) 운영"], ["3월", "한국문화예술위원회 업무 협약"], ["3월", "KT&G, 한국메세나협회 아름드리 사업 프로그램 운영 및 업무 협약"], ["3월", "서울문화재단 서울 문화예술교육 지원사업(유아) 선정 및 업무 협약"], ["4월", "서울문화예술교육센터 은평 프로그램 운영 및 업무 협약"], ["5월", "KIA(기아자동차) 임직원 가족 프로그램 운영 및 업무 협약"], ["6월", "인천 관내 특수학교(급) 및 초·중·고등학교 교사연수 프로그램 운영 및 인천광역시 교육청 업무 협약"], ["6월", "전문무용수지원센터 댄서스 잡페어 운영 및 업무 협약"], ["6월", "한국문화예술교육진흥원 2026 문화예술교육사 현장역량 강화사업 연수 운영"], ["7월", "글로벌 게임회사 스마일게이트 업무 협약"], ["7월", "현대어린이책미술관 업무 협약/콘텐츠 제공"], ["8월", "(재)경기도경제과학진흥원 경기 AI디지털배움터 사업 운영사 선정"], ["8월", "(재)대구문화예술진흥원 문화예술교육 연수 - AI 역량강화 워크숍 운영 및 업무 협약"], ["8월", "(재)예술경영지원센터 2026 예술 일자리 박람회 참여기업 협약"], ["9월", "무용 동작에 대한 모션 데이터의 아카이빙을 위한 장치 및 방법 특허 등록(제10-3022703호)"], ["9월", "인천아트플랫폼 프로그램 운영 및 업무 협약"], ["9월", "노원문화재단 방과후 공연놀이터 운영 및 업무 협약"], ["9월", "마포문화재단 상상스위치 프로그램 선정 및 업무 협약"], ["10월", "성동 창의예술놀터 '뜻밖의 예술, 온 가족 예술제' 프로젝트 운영 및 성동구 업무 협약"], ["10월", "ABC Lab 상표 등록(제40-2611147호)"]]]];
+document.getElementById('t-hist').innerHTML=HIST.map(([y,l])=>`<h4>${y}</h4><dl class="cv">${l.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`).join('');
+// 메일 주소: 누르면 복사
+document.querySelectorAll('.mail').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.dataset.copy;
+  try{await navigator.clipboard.writeText(t);}
+  catch(e){const r=document.createRange();r.selectNodeContents(b);const g=getSelection();g.removeAllRanges();g.addRange(r);try{document.execCommand('copy');}catch(_){}}
+  b.textContent='복사됨 ✓';b.classList.add('done');
+  setTimeout(()=>{b.textContent=t;b.classList.remove('done');},1500);
+}));
+</script>
+
+</body>
+</html>
