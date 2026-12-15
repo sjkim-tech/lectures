@@ -29,7 +29,8 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offs
 
 nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-nav .name{font-weight:700;letter-spacing:.02em;text-decoration:none;color:var(--blue);font-size:17px}
+nav .name{font-weight:800;text-decoration:none;color:var(--navy);font-size:16px}
+nav .name span{font-weight:400;color:var(--ink-2);margin-left:10px;padding-left:10px;border-left:1px solid var(--grey)}
 nav .menu{display:flex;gap:20px;font-size:14px;flex-wrap:wrap}
 nav .menu a{text-decoration:none;color:var(--ink-2)}
 nav .menu a:hover{color:var(--blue)}
@@ -100,7 +101,7 @@ footer a{color:#fff}
 <body>
 
 <nav><div class="wrap">
-  <a class="name" href="#top">김서진</a>
+  <a class="name" href="#top">김서진<span>Body &amp; AI</span></a>
   <div class="menu"><a href="#apps">Body&amp;AI 체험하기</a><a href="#cv">이력</a><a href="#projects-sec">프로젝트</a><a href="#writing">집필·연구</a><a href="#talks-sec">강의·자문</a></div>
 </div></nav>
 
